@@ -1,0 +1,22 @@
+{
+  "brand": {
+    "ink": "#0E1426", "panel": "#1B2440", "tile": "#243156",
+    "gold": "#FFC043", "goldDeep": "#F5A524",
+    "goldGradient": ["#FFD56A", "#F5A524"],
+    "up": "#16A34A", "down": "#DC2626",
+    "scannerLooking": "#FFC043", "scannerFound": "#4ADE80"
+  },
+  "light": {
+    "background": "#FFF6E3", "warmTop": "#FFE6AE", "warmBottom": "#FFF8EA",
+    "surface": "#FFFFFF", "line": "#EDE4D3",
+    "text": "#0E1426", "textMuted": "#6B5F4B", "textFaint": "#9C9080",
+    "goldText": "#B7791F", "button": "#0E1426", "onButton": "#FFFFFF"
+  },
+  "dark": {
+    "background": "#0B0E18", "warmTop": "#1B2140", "warmBottom": "#0B0E18",
+    "surface": "#161A2B", "line": "#262B40",
+    "text": "#F4EFE6", "textMuted": "#B8AF9E", "textFaint": "#8A8273",
+    "goldText": "#FFC043", "button": "#FFC043", "onButton": "#0E1426"
+  },
+  "font": "Nunito"
+}
